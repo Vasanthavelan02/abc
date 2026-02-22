@@ -1,0 +1,17 @@
+ <form action="">
+        <label for="input"> First number</label>
+        <input type="number" name="" id="input1">
+        <label for="input2"> Second number</label>
+        <input type="number" name="" id="input2">
+            <button onclick="add()">Calculate</button>
+            <p id="result"></p>
+
+    </form>
+    <script>
+        function add(){
+            let n1 = document.getElementById("input1").value;
+            let n2 = document.getElementById("input2").value;
+            let sum = Number(n1)+Number(n2);
+            document.getElementById("result").textContent = sum;
+        }
+    </script>

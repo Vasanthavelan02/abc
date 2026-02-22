@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cart.css  ">
+</head>
+<body>
+    <h2>My Cart</h2>
+<div id="cart-items"></div>
+
+<script src="script.js"></script>
+<script>
+    let cartItems = document.getElementById("cart-items");
+    let total = 0;
+
+    cart.forEach(item => {
+        let row = document.createElement("div");
+        row.style.display = "flex";
+        row.style.alignItems = "center";
+        row.style.marginBottom = "15px";
+        row.style.borderBottom = "1px solid #ccc";
+        row.style.paddingBottom = "10px";
+
+        row.innerHTML = `
+            <img src="${item.image}" width="80" height="80" style="margin-right:15px">
+            <div>
+                <p><b>${item.name}</b></p>
+                <p>Qty: ${item.qty}</p>
+                <p>Price: Rs ${item.totalPrice}</p>
+            </div>
+        `;
+
+        cartItems.appendChild(row);
+        total += item.totalPrice;
+    });
+
+    let totalDiv = document.createElement("h3");
+    totalDiv.textContent = "Total Amount : Rs " + total;
+    cartItems.appendChild(totalDiv);
+</script>
+    
+</body>
+</html>
+    
+</body>
+</html>

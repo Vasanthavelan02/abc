@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form action="/submit" method="post" style=" border:solid black 1px; background-color: aquamarine;padding:20px;margin-right: 500px;">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"  placeholder="Enter your Name"  style="border: solid blueviolet;"> <br> <br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" ><br><br>
+  
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" ><br><br>
+        
+        <label for="phone No">Phone No:</label>
+        <input type="tel" id="phone No" name="phone No" ><br><br>
+        <label for="address">Address:</label>
+        <textarea name="address" id="address" ></textarea>
+        <br><br>
+
+        <label for=" terms and conditions"> I accept the terms and conditions</label>
+            <input type="checkbox" id="terms and conditions" name="terms and conditions" > <br> <br><br>
+ <label for=" skills"> Skills:</label><br>
+ <input type="radio" id="skill1" name="skills" value="skill1">
+ <label for="skill1">Skill 1</label><br>
+ <input type="radio" id="skill2" name="skills" value="skill2">
+ <label for="skill2">Skill 2</label><br>
+    <input type="radio" id="skill3" name="skills" value="skill3">
+    <label for="skill3">Skill 3</label><br><br>
+
+        <input type="submit" value="Register" style="background-color: crimson;color: black; border-color: cornsilk; border-radius: ;">
+    
+</body>
+</html>
